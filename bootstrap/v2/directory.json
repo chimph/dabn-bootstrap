@@ -1,14 +1,14 @@
 {
   "payload": {
     "schema": 2,
-    "issued_at": 1795948245,
-    "expires_at": 1796121045,
+    "issued_at": 1796038991,
+    "expires_at": 1796211791,
     "seeds": []
   },
   "signatures": [
     {
       "key_id": "official-2026-01",
-      "signature": "182913aec7e9630653682f463ac2e90fa7cedbf871dc53fe24645fe2c6257759cf6687b9be2a668be429d70abf0f94779073473a78d4a2a96b2af677ae0ffd0b"
+      "signature": "7cb4b779d9882ce279416048dd8411aace6108fd932b98cd8493ea1478cd74ee581e3ab0b5d0fa478d122b7a23b3714b3fc20860f1cc581579a6405d48057301"
     }
   ]
 }
